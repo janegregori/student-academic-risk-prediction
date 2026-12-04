@@ -4,6 +4,18 @@ AcademicRisk is a machine learning web application that predicts student academi
 
 Developed as a final project for CS 105 – DATA SCIENCE 5 (Practical Machine Learning).
 
+
+
+## Live Application
+
+Access the deployed AcademicRisk web application:
+
+[Launch AcademicRisk](https://student-academic-risk-prediction-cs-105.streamlit.app)
+
+Deployed using Streamlit Community Cloud.
+
+
+
 ## Features
 
 - Student information input form
@@ -16,6 +28,8 @@ Developed as a final project for CS 105 – DATA SCIENCE 5 (Practical Machine Le
 - About the Model page
 - Model performance information
 
+
+
 ## Machine Learning Models
 
 - Logistic Regression (Baseline)
@@ -23,6 +37,8 @@ Developed as a final project for CS 105 – DATA SCIENCE 5 (Practical Machine Le
 - Random Forest (Selected Model)
 
 Random Forest was selected because it achieved the highest at-risk recall on the validation dataset.
+
+
 
 ## Dataset
 
@@ -36,6 +52,8 @@ Random Forest was selected because it achieved the highest at-risk recall on the
 - Task: Binary Classification
 - Target Variable: `at_risk`
 - Target Classes: 0 – Not at Risk, 1 – At Risk
+
+
 
 ## Model Performance
 
@@ -52,6 +70,8 @@ The selected Random Forest model was evaluated on a held-out test dataset of 375
 
 Precision, recall, and F1-score refer to the at-risk class.
 
+
+
 ## Technologies Used
 
 - Python
@@ -63,6 +83,8 @@ Precision, recall, and F1-score refer to the at-risk class.
 - Google Colab
 - Visual Studio Code
 - Git and GitHub
+
+
 
 ## Installation and Setup
 
@@ -85,6 +107,8 @@ Run the application:
 python -m streamlit run app.py
 ```
 
+
+
 ## Group Members
 
 - Eljie Canete
@@ -92,6 +116,8 @@ python -m streamlit run app.py
 - Jeneleen Facto
 - Jane Pauleen Gregori
 - Louise Joi Hader
+
+
 
 ## Disclaimer
 
